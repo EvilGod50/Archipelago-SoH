@@ -149,6 +149,11 @@ Items from other games in the MultiWorld will use a custom Archipelago Model tha
 - Junk items will appear as a grayed out version of this.
 - Traps will be disguised as Progression items!
 
+## I cant open this locked door and the key for it is behind that door?
+
+There is a few instances where this can happen, first if you have the `Skeleton Key` option enabled, this is taken into account by logic and may be required to continue past that door.
+Second if you have the `accessibility` option set to minimal but dont have `skeleton key` enabled, this means anything behind that locked door is not logically required for you to beat the run.
+
 ## Is there an option for no logic?
 
 Yes there is. There is a two step process to allow for generating a no logic seed.
