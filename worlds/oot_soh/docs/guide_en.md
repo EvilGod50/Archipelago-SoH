@@ -131,6 +131,13 @@ More features will come with future updates.
 Yes, Death Link is not in the `Options Creator` or YAML, it is enabled on the connection screen as a toggle when you enter your room details in SoH Client itself.  
 Trap and Damage Links can also be found here.
 
+## I cant open ship from the AP Launcher?
+
+Please be aware that the AP launcher or Slot Name option is just for launching the Ship Client you download when setting up, it will ask for the Ship client when opened.  
+If clicking this button does nothing you may of set the wrong file to open, in which case you will need to change a line in the `host.yaml` file in your Archipelago folder.  
+Look for the line: `oot_soh_options:` inside the host file and either delete or clear the path from the following lines: `executable_path:` and `soh_settings_folder:`.  
+After this restart the AP Launcher and try clicking Ship of Harkinian Client again, it should ask you for the path to your Ship Client download, if the path is correct the Ship Client should load correctly.
+
 ## What items from Ship of Harkinian can appear in another player's world?
 
 Every item has a chance to appear in another player's world.  
